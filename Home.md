@@ -1,7 +1,7 @@
 # Welcome to the WongtonSoup wiki!
 [Project Milestones](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Project-Milestones)
 
-CRC cards:[CRC.pdf](https://github.com/CMPUT301F23T34/WongtonSoup/files/13050349/CRC.pdf "Download PDF")
+CRC cards: [CRC.pdf](https://github.com/CMPUT301F23T34/WongtonSoup/files/13050349/CRC.pdf "Download PDF")
 
 ## [Meeting Minutes](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Meeting-Minutes "link to page")
 
