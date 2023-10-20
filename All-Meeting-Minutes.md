@@ -1,0 +1,1 @@
+*[Thu Oct 12](https://github.com/CMPUT301F23T34/WongtonSoup/files/13058286/Thu.Oct.12.Meeting.Minutes.3f23798f4e6549278920ae6c46eb6f1c.md)
