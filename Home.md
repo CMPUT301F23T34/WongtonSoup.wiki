@@ -3,7 +3,7 @@
 
 CRC cards:[CRC.pdf](https://github.com/CMPUT301F23T34/WongtonSoup/files/13050349/CRC.pdf "Download PDF")
 
-# # [Meeting Minutes](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Meeting-Minutes)
+## [Meeting Minutes](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Meeting-Minutes)
 
 > [!NOTE]
 > You can find all of our Meeting Minutes [here](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Meeting-Minutes).
