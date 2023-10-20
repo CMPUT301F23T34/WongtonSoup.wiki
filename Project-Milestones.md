@@ -6,4 +6,7 @@
 > * [Storyboard](https://www.figma.com/file/MJnMWlCTy8DPGv6VAQr7sb/App-Mockup?type=design&node-id=0-1&mode=design "Figma: in progress")
 > * [Backlog](https://github.com/orgs/CMPUT301F23T34/projects/3 "Board view")
 * Part 3: Half-Way Checkpoint
-> * 
+> * Develop a usable, interactive, mobile application.
+> * Refine object-oriented design.
+> * Produce tests.
+> * Follow scrum practices.
