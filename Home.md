@@ -1,7 +1,5 @@
 # Welcome to the WongtonSoup wiki!
 [Project Milestones](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Project-Milestones)
-> [!IMPORTANT]
-> Test text
 
 
 CRC cards:[CRC.pdf](https://github.com/CMPUT301F23T34/WongtonSoup/files/13050349/CRC.pdf "Download PDF")
