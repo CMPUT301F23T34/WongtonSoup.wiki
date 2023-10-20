@@ -1,4 +1,7 @@
-* Part 1
+# Welcome to WongtonSoup wiki! 
+## Meeting Minutes 
+## Project Milestones
+ * Part 1
 > * [Team](../README.md)
 * Part 2
 > * [CRC cards](https://github.com/CMPUT301F23T34/WongtonSoup/files/13050456/CRC.pdf "Download PDF")
