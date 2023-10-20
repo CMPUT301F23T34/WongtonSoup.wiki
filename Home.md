@@ -8,5 +8,6 @@ CRC cards:[CRC.pdf](https://github.com/CMPUT301F23T34/WongtonSoup/files/13050349
 
 
 ![wongtonsoup-header](https://github.com/CMPUT301F23T34/WongtonSoup/assets/89949279/fa443c73-be36-435c-91d5-1b087567d1e5)
-![Storyboard](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/921aa11c-5637-4cd7-8359-269da4dfd6d0)
-![App_Mockup](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/4582c976-c47b-4b6d-a3f8-b5f72bcb01cf)
+
+![Storyboard](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/7fde33e8-839e-4f1e-bb92-a3f8f09829da)
+![App_Mockup](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/26845ad2-8163-4b74-be89-78ff55ae990b)
