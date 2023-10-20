@@ -58,5 +58,3 @@ Any files/URLs that are important which were discussed.
 [](https://eclass.srv.ualberta.ca/mod/assign/view.php?id=7205637)
 
 ---
-
-- [ ]  Published to GitHub Wiki?
