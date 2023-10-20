@@ -1,5 +1,3 @@
-# Welcome to WongtonSoup wiki! 
-## Meeting Minutes 
 ## Project Milestones
  * Part 1
 > * [Team](../README.md)
