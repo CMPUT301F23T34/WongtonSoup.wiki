@@ -1,0 +1,10 @@
+## Project Part 2: Storyboard
+* The storyboard was constructed using figma 
+* Whole team participated in discussion about the look and useablity
+> * [link to figma, need to make arrows clear](https://www.figma.com/file/MJnMWlCTy8DPGv6VAQr7sb/App-Mockup?type=design&node-id=0-1&mode=design "Figma: in progress")
+
+
+App Mockup
+![Storyboard](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/7fde33e8-839e-4f1e-bb92-a3f8f09829da)
+Storyboard with arrows
+![App_Mockup](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/26845ad2-8163-4b74-be89-78ff55ae990b)
