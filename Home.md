@@ -12,6 +12,17 @@
 | Yihui Wang     | yihui4   |
 
 ## [Project Milestones](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Project-Milestones)
+* Part 1: Team Repo
+> * [Team](https://github.com/CMPUT301F23T34/WongtonSoup/blob/e99fe567d3c6acc9a567640e01b06affbae76aac/README.md)
+* Part 2: Preparation
+> * [CRC cards](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Part2-CRC-Cards)
+> * [Storyboard](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Part2-Storyboard)
+> * [Backlog](https://github.com/orgs/CMPUT301F23T34/projects/3 "Board view")
+* Part 3: Half-Way Checkpoint
+> * Develop a usable, interactive, mobile application.
+> * Refine object-oriented design.
+> * Produce tests.
+> * Follow scrum practices.
 
 
 ## [Meeting Minutes](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Meeting-Minutes "link to page")
