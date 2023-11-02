@@ -1,5 +1,17 @@
 # Welcome to the WongtonSoup wiki!
-[Project Milestones](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Project-Milestones)
+## Wongton Soup - Team 34
+
+### :point_right: Team Members :point_left:	
+| Full Name      | CCID     |
+| -------------- | -------- |
+| Matthew Jacobs | mjacobs  | 
+| Lina Saha      | linaaman |
+| Rylann Andrews | rylann   |
+| Tony Hu        | tyhu     |
+| Liam Houston   | lhouston |
+| Yihui Wang     | yihui4   |
+
+##[Project Milestones](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Project-Milestones)
 
 CRC cards: [CRC.pdf](https://github.com/CMPUT301F23T34/WongtonSoup/files/13050349/CRC.pdf "Download PDF")
 
