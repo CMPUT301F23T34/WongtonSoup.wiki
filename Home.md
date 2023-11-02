@@ -5,7 +5,7 @@ CRC cards: [CRC.pdf](https://github.com/CMPUT301F23T34/WongtonSoup/files/1305034
 
 ## [Meeting Minutes](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Meeting-Minutes "link to page")
 * [Thu Oct 16](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Thu-Oct-12-Meeting-Minutes)
-* [Thu Oct 25]https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Wed-Oct-25-Meeting-Minutes
+* [Thu Oct 25](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Wed-Oct-25-Meeting-Minutes)
 
 App Mockup
 ![Storyboard](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/7fde33e8-839e-4f1e-bb92-a3f8f09829da)
