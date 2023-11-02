@@ -9,6 +9,6 @@
 ![image](https://github.com/CMPUT301F23T34/WongtonSoup/assets/116121905/97e14588-1b38-42bd-97e7-7ed98f1476fc)
 
 ### Comments
-* Created and review by Tony, Liam, Lina
+* Created and reviewed by Tony, Liam, Lina
 
 
