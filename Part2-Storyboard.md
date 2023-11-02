@@ -1,7 +1,9 @@
 ## Project Part 2: Storyboard
 * The storyboard was constructed using figma 
 * Whole team participated in discussion about the look and useablity
-### [link to figma, need to make arrows clear](https://www.figma.com/file/MJnMWlCTy8DPGv6VAQr7sb/App-Mockup?type=design&node-id=0-1&mode=design "Figma: in progress")
+### [link to figma](https://www.figma.com/file/MJnMWlCTy8DPGv6VAQr7sb/App-Mockup?type=design&node-id=0-1&mode=design "Figma: in progress")
+> * need to make arrows clear
+> * add filtering by tags
 
 
 ### App Mockup
