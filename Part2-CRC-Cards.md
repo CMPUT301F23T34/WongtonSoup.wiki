@@ -8,8 +8,6 @@
 ![image](https://github.com/CMPUT301F23T34/WongtonSoup/assets/116121905/49294c89-caa6-4599-b78f-fa18b887aad9)
 ![image](https://github.com/CMPUT301F23T34/WongtonSoup/assets/116121905/97e14588-1b38-42bd-97e7-7ed98f1476fc)
 
-![image](<img width="840" alt="Screenshot 2023-11-10 at 4 01 26 PM" src="https://github.com/CMPUT301F23T34/WongtonSoup/assets/122176274/e8088277-6373-4d97-813b-70c9fd32c67b">)
-
 ### Comments
 * Created and reviewed by Tony, Liam, Lina
 
