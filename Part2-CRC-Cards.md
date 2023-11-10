@@ -7,7 +7,6 @@
 ![image](https://github.com/CMPUT301F23T34/WongtonSoup/assets/116121905/04982742-b496-4a23-9a07-e33831bfd56d)
 ![image](https://github.com/CMPUT301F23T34/WongtonSoup/assets/116121905/49294c89-caa6-4599-b78f-fa18b887aad9)
 ![image](https://github.com/CMPUT301F23T34/WongtonSoup/assets/116121905/97e14588-1b38-42bd-97e7-7ed98f1476fc)
-![image](file:///var/folders/fs/hps73gy530j393vlqdndqgpc0000gn/T/TemporaryItems/NSIRD_screencaptureui_R1kLjd/Screenshot%202023-11-10%20at%203.59.54%E2%80%AFPM.png)
 
 
 ### Comments
