@@ -7,6 +7,8 @@
 ![image](https://github.com/CMPUT301F23T34/WongtonSoup/assets/116121905/04982742-b496-4a23-9a07-e33831bfd56d)
 ![image](https://github.com/CMPUT301F23T34/WongtonSoup/assets/116121905/49294c89-caa6-4599-b78f-fa18b887aad9)
 ![image](https://github.com/CMPUT301F23T34/WongtonSoup/assets/116121905/97e14588-1b38-42bd-97e7-7ed98f1476fc)
+![image](https://github.com/CMPUT301F23T34/WongtonSoup/assets/116121905/63e8913e-ada1-4a22-9031-9e8942b45df7)
+
 
 ### Comments
 * Created and reviewed by Tony, Liam, Lina
