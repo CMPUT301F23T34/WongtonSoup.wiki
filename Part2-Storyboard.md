@@ -10,3 +10,6 @@
 ![Storyboard](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/7fde33e8-839e-4f1e-bb92-a3f8f09829da)
 ### Storyboard with arrows
 ![App_Mockup](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/26845ad2-8163-4b74-be89-78ff55ae990b)
+
+Clearer arrows with filtering by tags
+![App Mockup - CMPUT301F23T34](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/cb0deba6-fb4e-411b-9469-c349525304b9)
