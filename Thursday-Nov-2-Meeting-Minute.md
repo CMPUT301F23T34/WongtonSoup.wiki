@@ -1,8 +1,8 @@
-# Thursday Nov 7 Meeting Minute
+# Thursday Nov 2 Meeting Minute
 
 <aside>
 📆 **Meeting Details**
-Date: Nov. 7 
+Date: Nov. 2
 Time: 5:30
 Platform: In-Person
 
