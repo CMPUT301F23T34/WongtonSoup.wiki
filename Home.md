@@ -28,6 +28,7 @@
 ## [Meeting Minutes](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Meeting-Minutes "link to page")
 * [Thu Oct 16](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Thu-Oct-12-Meeting-Minutes)
 * [Thu Oct 25](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Wed-Oct-25-Meeting-Minutes)
+* [Thu Nov 2](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Wed-Nov-2-Meeting-Minutes)
 
 
 ![wongtonsoup-header](https://github.com/CMPUT301F23T34/WongtonSoup/assets/89949279/fa443c73-be36-435c-91d5-1b087567d1e5)
