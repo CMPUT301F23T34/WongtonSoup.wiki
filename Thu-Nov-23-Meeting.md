@@ -61,4 +61,4 @@ Any files/URLs that are important which were discussed.
 
 Completed by: 
 
-- [ ]  Published to GitHub Wiki?
+- [x]  Published to GitHub Wiki?
