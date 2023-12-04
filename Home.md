@@ -32,5 +32,6 @@
 * [Thu Nov 9](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Thursday-Nov-9-Meeting-Minute)
 
 
+
 ![wongtonsoup-header](https://github.com/CMPUT301F23T34/WongtonSoup/assets/89949279/fa443c73-be36-435c-91d5-1b087567d1e5)
 
