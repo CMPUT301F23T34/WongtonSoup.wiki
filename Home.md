@@ -23,6 +23,7 @@
 > * Refine object-oriented design.
 > * Produce tests.
 > * Follow scrum practices.
+> * (UML Diagram)[https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Part-3-UML]
 * Part 4: Final Checkpoint
 > * Develop a usable, interactive, mobile application.
 > * Produce a product demonstration.
