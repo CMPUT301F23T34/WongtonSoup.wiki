@@ -20,7 +20,7 @@
 > * [Backlog](https://github.com/orgs/CMPUT301F23T34/projects/3 "Board view")
 * Part 3: Half-Way Checkpoint
 > * Develop a usable, interactive, mobile application.
-> * Refine object-oriented design.
+> * Updated CRC cards
 > * Produce tests.
 > * Follow scrum practices.
 > * [UML Diagram](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Part-3-UML)
@@ -28,6 +28,7 @@
 > * Develop a usable, interactive, mobile application.
 > * Produce a product demonstration.
 > * Follow scrum practices.
+> * Update Storyboard
 
 
 ## [Meeting Minutes](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Meeting-Minutes "link to page")
