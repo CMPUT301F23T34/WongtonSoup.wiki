@@ -28,7 +28,7 @@
 > * Develop a usable, interactive, mobile application.
 > * Produce a product demonstration.
 > * Follow scrum practices.
-> * Update Storyboard
+> * [Update Storyboard](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Part2-Storyboard)
 
 
 ## [Meeting Minutes](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Meeting-Minutes "link to page")
