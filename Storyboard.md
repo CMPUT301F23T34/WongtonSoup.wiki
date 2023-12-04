@@ -13,3 +13,6 @@
 
 ### Clearer arrows with filtering by tags
 ![App Mockup - CMPUT301F23T34](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/cb0deba6-fb4e-411b-9469-c349525304b9)
+
+### Final Mockup/Storyboard adjustments
+![App Mockup - CMPUT301F23T34 (1)](https://github.com/CMPUT301F23T34/WongtonSoup/assets/100882433/87f69a25-f870-43a2-b6c8-19add0ed1d3c)
