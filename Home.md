@@ -24,9 +24,9 @@
 > * Produce tests.
 > * Follow scrum practices.
 * Part 4: Final Checkpoint
-> Develop a usable, interactive, mobile application.
-> Produce a product demonstration.
-> Follow scrum practices.
+> * Develop a usable, interactive, mobile application.
+> * Produce a product demonstration.
+> * Follow scrum practices.
 
 
 ## [Meeting Minutes](https://github.com/CMPUT301F23T34/WongtonSoup/wiki/Meeting-Minutes "link to page")
