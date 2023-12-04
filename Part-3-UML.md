@@ -1,2 +1,3 @@
 
-![wongtonsoup](https://github.com/CMPUT301F23T34/WongtonSoup/assets/81303624/9cc100e7-cfff-4c44-9650-7b2bab7cb972)
+![image](https://github.com/CMPUT301F23T34/WongtonSoup/assets/81303624/248b20ed-4e4e-4e97-8e01-9a7cd57d84b9)
+
